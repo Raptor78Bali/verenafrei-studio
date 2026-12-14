@@ -1,11 +1,215 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-l="en">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Verena Frei Studio · Food photography and recipe development</title>
+<meta name="claude:search" content="A bilingual English and German studio website for a food photographer and recipe developer. Visitors browse client case studies with photo galleries, read about a ship-your-product studio photography package and creator content, and find contact details. Warm paper, ink and olive editorial look, like a photographer portfolio site.">
+<meta name="description" content="Food photographer and recipe developer in Bali. Studio product photography for brands in Asia, Europe and the Gulf.">
 <meta name="robots" content="noindex">
-<title>Verena Frei Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500&family=IBM+Plex+Serif:ital,wght@0,300;1,300&display=swap" rel="stylesheet">
+<style>:root{--paper:#F2F0EA;--ink:#151513;--line:#D6D3CA;--dim:#77746B;--olive:#545C41;--olt:#5A6247;--cream:#ECE7DB}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:300 17px/1.6 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+html[data-l=en] [lang=de],html[data-l=de] [lang=en]{display:none}
+h1,h2,h3{font-family:"IBM Plex Serif",Georgia,serif;font-weight:300;line-height:1.08;margin:0;letter-spacing:-.01em}
+h1 em,h2 em{font-style:italic;color:var(--olt)}
+a{color:inherit}
+img{display:block;width:100%;height:auto}
+.w{max-width:1280px;margin:0 auto;padding:0 clamp(18px,4vw,52px)}
+.narrow{max-width:760px}
+.cap{font:400 10px/1.4 "IBM Plex Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin:0}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 24px;border:1px solid var(--ink);background:var(--ink);color:var(--paper);font:500 14px "IBM Plex Sans",sans-serif;text-decoration:none;transition:opacity .2s}
+.btn:hover{opacity:.85}.btn.o{background:transparent;color:var(--ink)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+:focus-visible{outline:2px solid var(--olt);outline-offset:3px}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;gap:26px;height:62px}
+.logo{font:400 18px "IBM Plex Serif",serif;text-decoration:none;margin-right:auto;white-space:nowrap}.logo em{color:var(--olt)}
+.nl{display:flex;gap:24px;font-size:14px}.nl a{text-decoration:none;color:var(--dim)}.nl a:hover{color:var(--ink)}
+.lg{display:flex;border:1px solid var(--line)}.lg button{min-width:42px;min-height:34px;border:0;background:none;color:var(--dim);font:500 11px "IBM Plex Mono";cursor:pointer}
+.lg button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+@media(max-width:820px){.nl{display:none}}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,80px);align-items:center;padding-block:clamp(40px,7vw,104px)}
+.hero h1{font-size:clamp(38px,5.4vw,70px);margin:18px 0 22px}
+.lead{font-size:clamp(18px,1.6vw,21px);color:#3B3A35;max-width:34em;margin:0 0 20px}
+.ht p{max-width:34em}
+.price{font-size:20px;margin:26px 0 18px}
+.hi{margin:0;position:relative}.hi img{aspect-ratio:4/5;object-fit:cover}.hi figcaption{margin-top:10px}
+@media(max-width:820px){.hero .w{grid-template-columns:1fr}}
+.band{padding-block:clamp(60px,8vw,120px);border-top:1px solid var(--line)}
+.hd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px 64px;margin-bottom:52px;align-items:end}
+.hd h2{font-size:clamp(32px,4vw,52px);margin-top:12px}.hd p{margin:0;color:var(--dim);max-width:36em}
+@media(max-width:820px){.hd{grid-template-columns:1fr}}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.4vw,32px)}
+@media(max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+.card{text-decoration:none;display:flex;flex-direction:column;gap:14px}
+.cv{overflow:hidden;background:var(--cream)}.cv img{aspect-ratio:4/5;object-fit:cover;transition:transform .6s ease}
+.card:hover .cv img{transform:scale(1.035)}
+.ci h3{font-size:26px;margin:6px 0 4px}.ci p{margin:0;color:var(--dim);font-size:15px}
+.card.stat{background:var(--olive);color:#EEF0E6;padding:28px;justify-content:space-between;min-height:100%}
+.card.stat .cap{color:#BFC4AE}.card.stat p{color:#DCDFD0}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:28px 0;border-top:1px solid #7A8263;border-bottom:1px solid #7A8263;padding:18px 0}
+.nums b{display:block;font:300 clamp(30px,3.4vw,44px)/1 "IBM Plex Serif",serif;margin-bottom:6px}.nums span{font-size:12.5px}
+.logos{margin-top:72px;padding-top:36px;border-top:1px solid var(--line)}
+.cl{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;font:300 clamp(17px,1.8vw,21px) "IBM Plex Serif",serif;color:var(--dim)}.cl span{color:var(--ink)}.cl i{font-style:normal}
+.dark{background:var(--ink);color:var(--paper);border-top:0}.dark .hd p,.dark .cap{color:#9C998F}
+.sv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#33322E;border:1px solid #33322E}
+.sv a{background:var(--ink);padding:30px 26px 34px;text-decoration:none;display:flex;flex-direction:column;gap:12px;transition:background .25s}
+.sv a:hover{background:#1F1F1C}.sv h3{font-size:26px}.sv p{margin:0;color:#B9B6AC;font-size:15.5px;flex:1}.more{font-size:14px;color:#C9CDB5}
+@media(max-width:860px){.sv{grid-template-columns:1fr}}
+.ugc{background:var(--cream)}
+.ug{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.ug h2{font-size:clamp(32px,4vw,52px);margin:12px 0 20px}.ug p{max-width:34em}
+.ugi{display:grid;grid-template-columns:1fr 1fr;gap:14px}.ugi img{aspect-ratio:9/16;object-fit:cover;border-radius:14px}
+.ugi img:nth-child(2){margin-top:48px}
+@media(max-width:820px){.ug{grid-template-columns:1fr}}
+.ticks{list-style:none;padding:0;margin:22px 0 28px}.ticks li{padding:10px 0 10px 26px;border-bottom:1px solid var(--line);position:relative;font-size:15.5px}
+.ticks li::before{content:"";position:absolute;left:2px;top:19px;width:10px;height:1px;background:var(--olt)}
+.ab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px 64px}.ab h2{font-size:clamp(32px,4vw,52px);margin-top:12px}.ab p{margin:0 0 18px;max-width:38em}
+@media(max-width:820px){.ab{grid-template-columns:1fr}}
+.ct{background:var(--ink);color:var(--paper)}
+.ct .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,90px);padding-block:clamp(60px,8vw,120px)}
+.ct h2{font-size:clamp(34px,4.6vw,58px);margin:12px 0 22px}.ct p{color:#C9C6BC}.ct .cap{color:#8F8C83}
+.mail{font:400 15px/1.9 "IBM Plex Mono",monospace;margin-top:28px}
+.brief{border:1px solid #3A3935;padding:30px}.brief ol{margin:16px 0 26px;padding-left:20px;color:#DAD7CD}.brief li{padding:5px 0}
+.ct .btn{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+@media(max-width:820px){.ct .w{grid-template-columns:1fr}}
+footer{background:var(--ink);color:#8F8C83;border-top:1px solid #2A2A27}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-block:24px;font-size:13px}footer a{text-decoration:none}
+.chd .w{padding-block:clamp(28px,4vw,56px) clamp(40px,6vw,80px)}
+.back{display:inline-block;text-decoration:none;margin-bottom:28px}
+.cg{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,80px);align-items:start}
+.cg h1{font-size:clamp(44px,6vw,80px);margin:12px 0 14px}.cg p{max-width:34em}
+.ci1{margin:0}.ci1 img{max-height:82vh;object-fit:cover}
+@media(max-width:820px){.cg{grid-template-columns:1fr}}
+.facts{margin:28px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.facts li{display:grid;grid-template-columns:8em minmax(0,1fr);gap:16px;padding:13px 0;border-bottom:1px solid var(--line);font-size:15px}.facts .cap{padding-top:4px}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:clamp(14px,2vw,24px)}.gal figure{margin:0}.gal img{aspect-ratio:4/5;object-fit:cover}.gal figure:first-child{grid-column:span 2}.gal figure:first-child img{aspect-ratio:auto;height:100%}
+@media(max-width:600px){.gal figure:first-child{grid-column:auto}}
+.next .w{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-block:44px;border-top:1px solid var(--line);flex-wrap:wrap}
+.next a:first-child{text-decoration:none}.next b{display:block;font:300 clamp(28px,3.4vw,42px) "IBM Plex Serif",serif;margin-top:6px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.steps{padding-left:20px;margin:22px 0}.steps li{padding:9px 0;border-bottom:1px solid var(--line)}
+@media(max-width:860px){.three{grid-template-columns:1fr}}
+.strip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:64px}.strip img{aspect-ratio:2/3;object-fit:cover}
+@media(max-width:820px){.strip{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.note{color:var(--dim);font-size:14.5px;margin-top:22px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+
+.card.wide{grid-column:span 2}.card.wide .cv img{aspect-ratio:3/2}
+.card.stat.wide{display:grid;grid-template-columns:1fr;align-content:center}
+@media(max-width:560px){.card.wide{grid-column:auto}}
+</style>
 </head>
-<body style="background:#000;color:#fff;font-family:sans-serif;display:grid;place-items:center;height:100vh;margin:0">
-<p>verenafrei.studio, coming soon</p>
-</body>
-</html>
+<body>
+<nav><div class="w">
+<a class="logo" href="index.html">Verena Frei <em>Studio</em></a>
+<div class="nl">
+<a href="index.html#work"><span lang="en">Work</span><span lang="de">Arbeiten</span></a>
+<a href="ship-it/index.html"><span lang="en">Ship it</span><span lang="de">Versand</span></a>
+<a href="index.html#ugc"><span lang="en">Creator content</span><span lang="de">Creator Content</span></a>
+<a href="index.html#contact"><span lang="en">Contact</span><span lang="de">Kontakt</span></a>
+</div>
+<div class="lg" role="group" aria-label="Language"><button data-set="en" aria-pressed="true">EN</button><button data-set="de" aria-pressed="false">DE</button></div>
+</div></nav>
+
+<header class="hero"><div class="w">
+<div class="ht">
+<p class="cap"><span lang="en">Food photographer · recipe developer · cookbook author</span><span lang="de">Foodfotografin · Rezeptentwicklerin · Kochbuchautorin</span></p>
+<h1><span lang="en">Recipes developed, styled and photographed. <em>One hand, start to finish.</em></span><span lang="de">Rezepte entwickelt, gestylt und fotografiert. <em>Alles aus einer Hand.</em></span></h1>
+<p class="lead"><span lang="en">Ten years of work for Sage, Samsung, IKEA, Knorr and Migros. Three cookbooks. Today I shoot in my studio in Bali for brands across Asia, Europe and the Gulf: you ship the product, I deliver the images.</span><span lang="de">Zehn Jahre Arbeit für Sage, Samsung, IKEA, Knorr und Migros. Drei Kochbücher. Heute fotografiere ich in meinem Studio in Bali für Marken in Asien, Europa und am Golf: Sie schicken das Produkt, ich liefere die Bilder.</span></p>
+<div class="ctas"><a class="btn" href="ship-it/index.html"><span lang="en">Ship it to my studio</span><span lang="de">Schick es in mein Studio</span></a><a class="btn o" href="#work"><span lang="en">See the work</span><span lang="de">Arbeiten ansehen</span></a></div>
+</div>
+<figure class="hi"><img src="img/evzyn/01.jpg" width="1067" height="1600" alt="EVZYN granola bowl with honey"  decoding="async" class=""><figcaption class="cap">EVZYN · 2026</figcaption></figure>
+</div></header>
+
+<section class="band" id="work"><div class="w">
+<div class="hd"><div><p class="cap"><span lang="en">Selected work</span><span lang="de">Ausgewählte Arbeiten</span></p><h2><span lang="en">Ten clients, ten different briefs</span><span lang="de">Zehn Kunden, zehn verschiedene Briefings</span></h2></div>
+<p><span lang="en">Product shots, process series, seasonal campaigns and complete recipe libraries. Each case shows the brief, what I delivered and a selection of the images.</span><span lang="de">Produktbilder, Prozessserien, Saisonkampagnen und komplette Rezeptbibliotheken. Jeder Case zeigt das Briefing, was ich geliefert habe, und eine Auswahl der Bilder.</span></p></div>
+<div class="grid"><a class="card wide" href="work/evzyn.html">
+<div class="cv"><img src="img/evzyn/03.jpg" width="1600" height="1067" alt="EVZYN" loading="lazy" decoding="async" class=""></div>
+<div class="ci"><span class="cap">2026 · <span lang="en">Singapore · shot in Bali</span><span lang="de">Singapur · fotografiert in Bali</span></span><h3>EVZYN</h3><p><span lang="en">Launch imagery for a Mediterranean pantry brand</span><span lang="de">Launch-Bilder für eine mediterrane Feinkostmarke</span></p></div></a><a class="card" href="work/sage.html">
+<div class="cv"><img src="img/sage/01.jpg" width="1600" height="1600" alt="Sage Appliances" loading="lazy" decoding="async" class=""></div>
+<div class="ci"><span class="cap">2019–2021 · <span lang="en">Switzerland</span><span lang="de">Schweiz</span></span><h3>Sage Appliances</h3><p><span lang="en">Recipes and content for four product lines</span><span lang="de">Rezepte und Content für vier Produktlinien</span></p></div></a><a class="card" href="work/samsung.html">
+<div class="cv"><img src="img/samsung/01.jpg" width="1600" height="1600" alt="Samsung" loading="lazy" decoding="async" class=""></div>
+<div class="ci"><span class="cap">2020–2021 · <span lang="en">Switzerland</span><span lang="de">Schweiz</span></span><h3>Samsung</h3><p><span lang="en">Two menus for the Dual Cook Steam oven</span><span lang="de">Zwei Menüs für den Dual-Cook-Steam-Ofen</span></p></div></a><a class="card" href="work/ikea.html">
+<div class="cv"><img src="img/ikea/01.jpg" width="1200" height="1600" alt="IKEA" loading="lazy" decoding="async" class=""></div>
+<div class="ci"><span class="cap">2018–2021 · <span lang="en">Switzerland</span><span lang="de">Schweiz</span></span><h3>IKEA</h3><p><span lang="en">Ten-plus home and table campaigns in four years</span><span lang="de">Über zehn Wohn- und Tischkampagnen in vier Jahren</span></p></div></a><a class="card" href="work/knorr.html">
+<div class="cv"><img src="img/knorr/01.jpg" width="1200" height="1200" alt="Knorr" loading="lazy" decoding="async" class=""></div>
+<div class="ci"><span class="cap">2019–2020 · <span lang="en">Switzerland</span><span lang="de">Schweiz</span></span><h3>Knorr</h3><p><span lang="en">Seven recipes, 82 images for a spice range</span><span lang="de">Sieben Rezepte, 82 Bilder für eine Gewürzlinie</span></p></div></a><div class="card stat wide"><div class="ci">
+<span class="cap">2023–2024 · <span lang="en">Switzerland · shot in Bali</span><span lang="de">Schweiz · fotografiert in Bali</span></span>
+<h3><span lang="en">Swiss recipe platform</span><span lang="de">Schweizer Rezeptplattform</span></h3>
+<div class="nums"><div><b>144</b><span lang="en">recipes</span><span lang="de">Rezepte</span></div><div><b>20</b><span lang="en">months</span><span lang="de">Monate</span></div><div><b>100%</b><span lang="en">remote from Bali</span><span lang="de">remote aus Bali</span></div></div>
+<p><span lang="en">Developed, cooked, styled, photographed and edited every recipe for one of Switzerland’s best-known recipe platforms, delivered on schedule from my Bali studio.</span><span lang="de">Jedes Rezept für eine der bekanntesten Schweizer Rezeptplattformen entwickelt, gekocht, gestylt, fotografiert und bearbeitet, termingerecht aus meinem Studio in Bali geliefert.</span></p>
+</div></div><a class="card" href="work/migros.html">
+<div class="cv"><img src="img/migros/01.jpg" width="1600" height="1600" alt="Migros" loading="lazy" decoding="async" class=""></div>
+<div class="ci"><span class="cap">2018–2021 · <span lang="en">Switzerland</span><span lang="de">Schweiz</span></span><h3>Migros</h3><p><span lang="en">Seasonal campaigns for Switzerland’s largest retailer</span><span lang="de">Saisonkampagnen für den grössten Detailhändler der Schweiz</span></p></div></a><a class="card" href="work/alnatura.html">
+<div class="cv"><img src="img/alnatura/01.jpg" width="1200" height="1200" alt="Alnatura" loading="lazy" decoding="async" class=""></div>
+<div class="ci"><span class="cap">2017–2020 · <span lang="en">Switzerland</span><span lang="de">Schweiz</span></span><h3>Alnatura</h3><p><span lang="en">Organic pantry products, made into recipes</span><span lang="de">Bio-Produkte aus dem Vorratsschrank, als Rezepte</span></p></div></a><a class="card" href="work/victorinox.html">
+<div class="cv"><img src="img/victorinox/01.jpg" width="1600" height="1600" alt="Victorinox" loading="lazy" decoding="async" class=""></div>
+<div class="ci"><span class="cap">2021 · <span lang="en">Switzerland · shot in Bali</span><span lang="de">Schweiz · fotografiert in Bali</span></span><h3>Victorinox</h3><p><span lang="en">Swiss Modern knives, in the middle of the cooking</span><span lang="de">Swiss-Modern-Messer, mitten im Kochen</span></p></div></a><a class="card" href="work/hero.html">
+<div class="cv"><img src="img/hero/01.jpg" width="1280" height="1600" alt="Hero" loading="lazy" decoding="async" class=""></div>
+<div class="ci"><span class="cap">2018–2021 · <span lang="en">Switzerland</span><span lang="de">Schweiz</span></span><h3>Hero</h3><p><span lang="en">Three years of baking and breakfast with jam</span><span lang="de">Drei Jahre Backen und Frühstück mit Konfitüre</span></p></div></a></div>
+<div class="logos"><p class="cap"><span lang="en">Also worked with</span><span lang="de">Ausserdem gearbeitet mit</span></p><div class="cl"><span>Dr. Oetker</span><i aria-hidden="true">·</i><span>Weber</span><i aria-hidden="true">·</i><span>Dyson</span><i aria-hidden="true">·</i><span>Panasonic</span><i aria-hidden="true">·</i><span>Blue Elephant</span><i aria-hidden="true">·</i><span>Barilla</span><i aria-hidden="true">·</i><span>Sunday Natural</span><i aria-hidden="true">·</i><span>Canon</span><i aria-hidden="true">·</i><span>Fujifilm</span><i aria-hidden="true">·</i><span>Tchibo</span><i aria-hidden="true">·</i><span>Monini</span><i aria-hidden="true">·</i><span>McCormick</span><i aria-hidden="true">·</i><span>Prosecco DOC</span><i aria-hidden="true">·</i><span>Visit Copenhagen</span><i aria-hidden="true">·</i><span>Mazda</span><i aria-hidden="true">·</i><span>Ricola</span><i aria-hidden="true">·</i><span>Schweizer Brot</span><i aria-hidden="true">·</i><span>Gräfe und Unzer</span><i aria-hidden="true">·</i><span>NXT LVL</span></div></div>
+</div></section>
+
+<section class="band dark" id="services"><div class="w">
+<div class="hd"><div><p class="cap"><span lang="en">Services</span><span lang="de">Leistungen</span></p><h2><span lang="en">Three ways to work together</span><span lang="de">Drei Arten der Zusammenarbeit</span></h2></div>
+<p><span lang="en">Most food productions need a recipe developer, a stylist, a photographer and a retoucher. I am all four, so the brief stays in one head.</span><span lang="de">Die meisten Foodproduktionen brauchen Rezeptentwicklerin, Stylistin, Fotografin und Bildbearbeiterin. Ich bin alle vier, so bleibt das Briefing in einem Kopf.</span></p></div>
+<div class="sv">
+<a href="ship-it/index.html"><span class="cap">01</span><h3><span lang="en">Studio product photography</span><span lang="de">Produktfotografie im Studio</span></h3><p><span lang="en">Ship your product to Bali. One shoot day, styled and edited, 20 final images in 7 days. From USD 2,000.</span><span lang="de">Produkt nach Bali schicken. Ein Shooting-Tag, gestylt und bearbeitet, 20 finale Bilder in 7 Tagen. Ab USD 2’000.</span></p><span class="more"><span lang="en">The package →</span><span lang="de">Zum Paket →</span></span></a>
+<a href="#contact"><span class="cap">02</span><h3><span lang="en">Recipe development and cookbooks</span><span lang="de">Rezeptentwicklung und Kochbücher</span></h3><p><span lang="en">Recipes built for your product and market, tested, written in German or English and photographed. Up to complete cookbooks: 2 to 3 finished recipes a day.</span><span lang="de">Rezepte für Ihr Produkt und Ihren Markt, getestet, auf Deutsch oder Englisch geschrieben und fotografiert. Bis zum kompletten Kochbuch: 2 bis 3 fertige Rezepte pro Tag.</span></p><span class="more"><span lang="en">Ask for a quote →</span><span lang="de">Angebot anfragen →</span></span></a>
+<a href="#ugc"><span class="cap">03</span><h3><span lang="en">Creator content</span><span lang="de">Creator Content</span></h3><p><span lang="en">Short vertical videos and photos from my real kitchen, made for your ads and channels.</span><span lang="de">Kurze Hochformat-Videos und Fotos aus meiner echten Küche, für Ihre Ads und Kanäle.</span></p><span class="more"><span lang="en">How it works →</span><span lang="de">So funktioniert es →</span></span></a>
+</div>
+</div></section>
+
+<section class="band ugc" id="ugc"><div class="w ug">
+<div>
+<p class="cap"><span lang="en">Creator content</span><span lang="de">Creator Content</span></p>
+<h2><span lang="en">Real kitchen. Real hands. <em>Made for your ads.</em></span><span lang="de">Echte Küche. Echte Hände. <em>Gemacht für Ihre Ads.</em></span></h2>
+<p><span lang="en">Before it was called UGC, I made it: Reels for Sage, Samsung, Sunday Natural and Monini, filmed in my own kitchen and posted to an audience of 74,000 food lovers. Now I make the same content for your channels and paid ads.</span><span lang="de">Bevor es UGC hiess, habe ich es gemacht: Reels für Sage, Samsung, Sunday Natural und Monini, gefilmt in meiner eigenen Küche, für ein Publikum von 74’000 Foodfans. Heute mache ich denselben Content für Ihre Kanäle und Ads.</span></p>
+<ul class="ticks">
+<li><span lang="en">Vertical videos, 15 to 45 seconds, with hooks written for each platform</span><span lang="de">Hochformat-Videos, 15 bis 45 Sekunden, mit Hooks pro Plattform</span></li>
+<li><span lang="en">Hands-on cooking, reactions and product in use</span><span lang="de">Kochen, Reaktionen und Produkt im Einsatz</span></li>
+<li><span lang="en">Raw files plus edited cuts, usage rights for ads included</span><span lang="de">Rohdateien plus geschnittene Versionen, Werberechte inklusive</span></li>
+<li><span lang="en">German and English voice and captions</span><span lang="de">Deutsch und Englisch, Ton und Untertitel</span></li>
+</ul>
+<a class="btn" href="#contact"><span lang="en">Ask for creator rates</span><span lang="de">Creator-Konditionen anfragen</span></a>
+</div>
+<div class="ugi"><img src="img/ugc/01.jpg" width="1600" height="1600" alt="Creator content still" loading="lazy" decoding="async" class=""><img src="img/ugc/02.jpg" width="1280" height="1600" alt="Creator content still" loading="lazy" decoding="async" class=""></div>
+</div></section>
+
+<section class="band" id="about"><div class="w ab">
+<div><p class="cap"><span lang="en">About</span><span lang="de">Über mich</span></p><h2>Verena Frei</h2></div>
+<div>
+<p><span lang="en">I studied economics, then spent ten years making food look the way it tastes. I write recipes, cook them, style the table, take the picture and edit it. Two cookbooks with Gräfe und Unzer, a third with NXT LVL, and a recipe blog with 74,000 followers since 2016.</span><span lang="de">Ich habe Wirtschaft studiert und dann zehn Jahre lang Essen so aussehen lassen, wie es schmeckt. Ich schreibe Rezepte, koche sie, style den Tisch, mache das Bild und bearbeite es. Zwei Kochbücher bei Gräfe und Unzer, ein drittes bei NXT LVL und seit 2016 ein Rezeptblog mit 74’000 Followern.</span></p>
+<p><span lang="en">My studio is in Canggu, Bali. Brands send their products, we agree the brief on a call, and the images arrive within a week. It works for clients in Singapore as well as it did for clients in Zurich.</span><span lang="de">Mein Studio ist in Canggu, Bali. Marken schicken ihre Produkte, wir klären das Briefing in einem Call, und die Bilder kommen innert einer Woche. Das funktioniert für Kunden in Singapur genauso wie früher für Kunden in Zürich.</span></p>
+</div></div></section>
+
+<section class="ct" id="contact"><div class="w">
+<div>
+<p class="cap"><span lang="en">Contact</span><span lang="de">Kontakt</span></p>
+<h2><span lang="en">Tell me what you’re cooking up.</span><span lang="de">Erzählen Sie mir von Ihrem Projekt.</span></h2>
+<p><span lang="en">Send a few lines about your product and what you need. You get a fixed quote and a shoot date within 48 hours.</span><span lang="de">Schicken Sie ein paar Zeilen zu Ihrem Produkt und was Sie brauchen. Sie bekommen innert 48 Stunden ein Fixpreis-Angebot und einen Shooting-Termin.</span></p>
+<p class="mail"><a href="mailto:verena@frei-style.com?subject=Project%20enquiry">verena@frei-style.com</a><br><a href="https://instagram.com/verenafrei_studio">@verenafrei_studio</a><br><a href="https://www.linkedin.com/in/verenafrei">LinkedIn</a></p>
+</div>
+<div class="brief">
+<p class="cap"><span lang="en">A good brief has</span><span lang="de">Ein gutes Briefing enthält</span></p>
+<ol><li><span lang="en">Brand, website and country</span><span lang="de">Marke, Website und Land</span></li><li><span lang="en">Product(s) and how many</span><span lang="de">Produkt(e) und Anzahl</span></li><li><span lang="en">What the images or videos are for</span><span lang="de">Wofür die Bilder oder Videos sind</span></li><li><span lang="en">Deadline</span><span lang="de">Deadline</span></li><li><span lang="en">Budget range, if you have one</span><span lang="de">Budgetrahmen, falls vorhanden</span></li></ol>
+<a class="btn" href="mailto:verena@frei-style.com?subject=Project%20enquiry"><span lang="en">Email your brief</span><span lang="de">Briefing per E-Mail</span></a>
+</div>
+</div></section>
+<footer><div class="w">
+<span>© 2026 Verena Frei Studio</span>
+<span><a href="mailto:verena@frei-style.com">verena@frei-style.com</a> · <a href="https://instagram.com/verenafrei_studio">@verenafrei_studio</a> · <a href="impressum.html">Impressum</a></span>
+</div></footer>
+<script>
+{const r=document.documentElement;const set=l=>{r.dataset.l=l;r.lang=l;document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));try{localStorage.setItem('vfs-l',l)}catch(e){}};
+let l='en';try{l=localStorage.getItem('vfs-l')||(navigator.language||'').slice(0,2)==='de'&&'de'||'en'}catch(e){}set(l);
+document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>set(b.dataset.set));}
+</script>
+</body></html>

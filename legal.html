@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Impressum · Verena Frei Studio</title>
+<title>Legal · Verena Frei Studio</title>
 <meta name="claude:search" content="A bilingual English and German studio website for a food photographer and recipe developer. Visitors browse client case studies with photo galleries, read about a ship-your-product studio photography package and creator content, and find contact details. Warm paper, ink and olive editorial look, like a photographer portfolio site.">
 <meta name="description" content="">
 <meta name="robots" content="noindex">
@@ -113,6 +113,8 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;pad
 @media(max-width:820px){.reels.r4{display:flex}}
 .card.stat.wide{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);padding:0;overflow:hidden}.card.stat .sti{position:relative;min-height:240px}.card.stat .sti img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.card.stat .ci{padding:clamp(22px,3vw,40px);align-self:center}
 @media(max-width:820px){.card.stat.wide{grid-template-columns:1fr}.card.stat .sti img{aspect-ratio:4/3}}
+
+@media(max-width:560px){.grid{row-gap:64px}.grid>.card{position:relative}.grid>.card:not(:first-child)::before{content:'';position:absolute;left:0;right:0;top:-32px;height:1px;background:rgba(29,29,27,.18)}.card .ci h3{font-size:24px}}
 </style>
 </head>
 <body>
@@ -127,15 +129,16 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;pad
 <div class="lg" role="group" aria-label="Language"><button data-set="en" aria-pressed="true">EN</button><button data-set="de" aria-pressed="false">DE</button></div>
 </div></nav>
 <section class="band"><div class="w narrow">
-<h1>Impressum</h1>
-<p><b>Verena Frei Studio</b><br>Verena Frei<br>[ADDRESS LINE 1]<br>[ADDRESS LINE 2]<br>[COUNTRY]</p>
-<p>E-Mail: <a href="mailto:verena@frei-style.com">verena@frei-style.com</a></p>
+<h1><span lang="en">Legal and contact</span><span lang="de">Rechtliches und Kontakt</span></h1>
+<p><b>Verena Frei Studio</b><br>Verena Frei</p>
+<p>E-Mail: <a href="mailto:verena@frei-style.com">verena@frei-style.com</a><br>LinkedIn: <a href="https://www.linkedin.com/in/verenafrei">linkedin.com/in/verenafrei</a><br>Instagram: <a href="https://instagram.com/verenafrei_studio">@verenafrei_studio</a></p>
+<p><span lang="en">All images and videos on this site are my own work, shown with the clients’ projects they were made for. Please do not reuse them without permission.</span><span lang="de">Alle Bilder und Videos auf dieser Website sind meine eigene Arbeit und werden im Rahmen der jeweiligen Kundenprojekte gezeigt. Bitte nicht ohne Erlaubnis weiterverwenden.</span></p>
 <p class="cap"><span lang="en">Privacy</span><span lang="de">Datenschutz</span></p>
 <p><span lang="en">This site sets no cookies and uses no analytics. Fonts are loaded from Google Fonts. If you email me, I use your details only to answer your enquiry.</span><span lang="de">Diese Website setzt keine Cookies und nutzt keine Analyse-Tools. Schriften werden von Google Fonts geladen. Wenn Sie mir schreiben, nutze ich Ihre Angaben nur zur Beantwortung Ihrer Anfrage.</span></p>
 </div></section>
 <footer><div class="w">
 <span>© 2026 Verena Frei Studio</span>
-<span><a href="mailto:verena@frei-style.com">verena@frei-style.com</a> · <a href="https://instagram.com/verenafrei_studio">@verenafrei_studio</a> · <a href="impressum.html">Impressum</a></span>
+<span><a href="mailto:verena@frei-style.com">verena@frei-style.com</a> · <a href="https://instagram.com/verenafrei_studio">@verenafrei_studio</a> · <a href="legal.html"><span lang="en">Legal</span><span lang="de">Rechtliches</span></a></span>
 </div></footer>
 <script>
 {const r=document.documentElement;const set=l=>{r.dataset.l=l;r.lang=l;document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));try{localStorage.setItem('vfs-l',l)}catch(e){}};

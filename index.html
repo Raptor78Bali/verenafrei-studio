@@ -104,6 +104,10 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;pad
 .card.wide{grid-column:span 2}.card.wide .cv img{aspect-ratio:3/2}
 .card.stat.wide{display:grid;grid-template-columns:1fr;align-content:center}
 @media(max-width:560px){.card.wide{grid-column:auto}}
+
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2vw,24px);align-self:center}.stats div{border-top:1px solid var(--ink,#1d1d1b);padding-top:14px}.stats b{display:block;font:400 clamp(38px,4.6vw,64px)/1 'IBM Plex Serif',serif;letter-spacing:-.02em}.stats span{display:block;margin-top:8px;font-size:14px;opacity:.75;max-width:16em}
+.reels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.8vw,22px);margin-top:clamp(44px,6vw,80px)}.reel{margin:0}.ph{position:relative;aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:#222;cursor:pointer}.ph video{width:100%;height:100%;object-fit:cover;display:block}.snd{position:absolute;right:10px;bottom:10px;width:32px;height:32px;border-radius:50%;background:rgba(0,0,0,.45);display:grid;place-items:center;font-size:14px}.ph.on .snd{background:rgba(0,0,0,.7)}.ph.on .snd::after{content:'🔊';position:absolute}.ph.on .snd{color:transparent}.reel figcaption{margin-top:12px;font-size:14px;line-height:1.45}.reel figcaption span{opacity:.7}.rnote{margin-top:14px;font:12px 'IBM Plex Mono',monospace;opacity:.6}
+@media(max-width:820px){.reels{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.reels::-webkit-scrollbar{display:none}.reel{flex:0 0 62%;scroll-snap-align:start}.stats{margin-top:12px}}
 </style>
 </head>
 <body>
@@ -143,9 +147,9 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;pad
 <div class="cv"><img src="img/knorr/01.jpg" width="1200" height="1200" alt="Knorr" loading="lazy" decoding="async" class=""></div>
 <div class="ci"><span class="cap">2019–2020 · <span lang="en">Switzerland</span><span lang="de">Schweiz</span></span><h3>Knorr</h3><p><span lang="en">Seven recipes, 82 images for a spice range</span><span lang="de">Sieben Rezepte, 82 Bilder für eine Gewürzlinie</span></p></div></a><div class="card stat wide"><div class="ci">
 <span class="cap">2023–2024 · <span lang="en">Switzerland · shot in Bali</span><span lang="de">Schweiz · fotografiert in Bali</span></span>
-<h3><span lang="en">Swiss recipe platform</span><span lang="de">Schweizer Rezeptplattform</span></h3>
+<h3>Homemade.ch</h3>
 <div class="nums"><div><b>144</b><span lang="en">recipes</span><span lang="de">Rezepte</span></div><div><b>20</b><span lang="en">months</span><span lang="de">Monate</span></div><div><b>100%</b><span lang="en">remote from Bali</span><span lang="de">remote aus Bali</span></div></div>
-<p><span lang="en">Developed, cooked, styled, photographed and edited every recipe for one of Switzerland’s best-known recipe platforms, delivered on schedule from my Bali studio.</span><span lang="de">Jedes Rezept für eine der bekanntesten Schweizer Rezeptplattformen entwickelt, gekocht, gestylt, fotografiert und bearbeitet, termingerecht aus meinem Studio in Bali geliefert.</span></p>
+<p><span lang="en">Developed, cooked, styled, photographed and edited every recipe for Homemade.ch, one of Switzerland’s best-known recipe platforms, delivered on schedule from my Bali studio.</span><span lang="de">Jedes Rezept für Homemade.ch, eine der bekanntesten Schweizer Rezeptplattformen entwickelt, gekocht, gestylt, fotografiert und bearbeitet, termingerecht aus meinem Studio in Bali geliefert.</span></p>
 </div></div><a class="card" href="work/migros.html">
 <div class="cv"><img src="img/migros/01.jpg" width="1600" height="1600" alt="Migros" loading="lazy" decoding="async" class=""></div>
 <div class="ci"><span class="cap">2018–2021 · <span lang="en">Switzerland</span><span lang="de">Schweiz</span></span><h3>Migros</h3><p><span lang="en">Seasonal campaigns for Switzerland’s largest retailer</span><span lang="de">Saisonkampagnen für den grössten Detailhändler der Schweiz</span></p></div></a><a class="card" href="work/alnatura.html">
@@ -168,20 +172,29 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;pad
 </div>
 </div></section>
 
-<section class="band ugc" id="ugc"><div class="w ug">
+<section class="band ugc" id="ugc"><div class="w">
+<div class="ug">
 <div>
 <p class="cap"><span lang="en">Creator content</span><span lang="de">Creator Content</span></p>
 <h2><span lang="en">Real kitchen. Real hands. <em>Made for your ads.</em></span><span lang="de">Echte Küche. Echte Hände. <em>Gemacht für Ihre Ads.</em></span></h2>
-<p><span lang="en">Before it was called UGC, I made it: Reels for Sage, Samsung, Sunday Natural and Monini, filmed in my own kitchen and posted to an audience of 74,000 food lovers. Now I make the same content for your channels and paid ads.</span><span lang="de">Bevor es UGC hiess, habe ich es gemacht: Reels für Sage, Samsung, Sunday Natural und Monini, gefilmt in meiner eigenen Küche, für ein Publikum von 74’000 Foodfans. Heute mache ich denselben Content für Ihre Kanäle und Ads.</span></p>
+<p><span lang="en">Before it was called UGC, I made it: Reels for Sage, Samsung, Sunday Natural, Monini, IKEA and Glatt, filmed in my own kitchen and posted to an audience of 74,000 food lovers. I write the hook, the recipe and the caption, shoot it, cut it and deliver it ready for your channels and paid ads.</span><span lang="de">Bevor es UGC hiess, habe ich es gemacht: Reels für Sage, Samsung, Sunday Natural, Monini, IKEA und Glatt, gefilmt in meiner eigenen Küche, für ein Publikum von 74’000 Foodfans. Ich schreibe Hook, Rezept und Caption, filme, schneide und liefere alles fertig für Ihre Kanäle und Ads.</span></p>
 <ul class="ticks">
 <li><span lang="en">Vertical videos, 15 to 45 seconds, with hooks written for each platform</span><span lang="de">Hochformat-Videos, 15 bis 45 Sekunden, mit Hooks pro Plattform</span></li>
-<li><span lang="en">Hands-on cooking, reactions and product in use</span><span lang="de">Kochen, Reaktionen und Produkt im Einsatz</span></li>
+<li><span lang="en">Hands-on cooking, on-camera moments and product in use</span><span lang="de">Kochen, Momente vor der Kamera und Produkt im Einsatz</span></li>
+<li><span lang="en">Captions and recipe texts in German and English</span><span lang="de">Captions und Rezepttexte auf Deutsch und Englisch</span></li>
 <li><span lang="en">Raw files plus edited cuts, usage rights for ads included</span><span lang="de">Rohdateien plus geschnittene Versionen, Werberechte inklusive</span></li>
-<li><span lang="en">German and English voice and captions</span><span lang="de">Deutsch und Englisch, Ton und Untertitel</span></li>
 </ul>
 <a class="btn" href="#contact"><span lang="en">Ask for creator rates</span><span lang="de">Creator-Konditionen anfragen</span></a>
 </div>
-<div class="ugi"><img src="img/ugc/01.jpg" width="1600" height="1600" alt="Creator content still" loading="lazy" decoding="async" class=""><img src="img/ugc/02.jpg" width="1280" height="1600" alt="Creator content still" loading="lazy" decoding="async" class=""></div>
+<div class="stats">
+<div><b>74K</b><span><span lang="en">Instagram followers on @frei_style</span><span lang="de">Instagram-Follower auf @frei_style</span></span></div>
+<div><b>5</b><span><span lang="en">new recipes a week, one every weekday</span><span lang="de">neue Rezepte pro Woche, eins pro Werktag</span></span></div>
+<div><b>10</b><span><span lang="en">years of food content, since 2016</span><span lang="de">Jahre Food Content, seit 2016</span></span></div>
+<div><b>3</b><span><span lang="en">published cookbooks</span><span lang="de">veröffentlichte Kochbücher</span></span></div>
+</div>
+</div>
+<div class="reels"><figure class="reel"><div class="ph"><video src="vid/01.mp4" poster="vid/01.jpg" muted loop playsinline preload="none" aria-label="Sage video"></video><span class="snd" aria-hidden="true">🔇</span></div><figcaption><b>Sage</b> · Smart Oven Air Fryer<br><span><span lang="en">Fries and crispy veggie sticks, no deep fryer.</span><span lang="de">Pommes und knusprige Gemüsesticks, ganz ohne Fritteuse.</span></span></figcaption></figure><figure class="reel"><div class="ph"><video src="vid/02.mp4" poster="vid/02.jpg" muted loop playsinline preload="none" aria-label="Glatt video"></video><span class="snd" aria-hidden="true">🔇</span></div><figcaption><b>Glatt</b> · Sushi at home<br><span><span lang="en">Sushi night, rolled at the kitchen table.</span><span lang="de">Sushi-Abend, gerollt am Küchentisch.</span></span></figcaption></figure><figure class="reel"><div class="ph"><video src="vid/03.mp4" poster="vid/03.jpg" muted loop playsinline preload="none" aria-label="IKEA Festival video"></video><span class="snd" aria-hidden="true">🔇</span></div><figcaption><b>IKEA Festival</b> · Recipe video<br><span><span lang="en">Cinnamon roll pancakes, Swedish style.</span><span lang="de">Zimtschnecken-Pancakes, schwedisch inspiriert.</span></span></figcaption></figure><figure class="reel"><div class="ph"><video src="vid/04.mp4" poster="vid/04.jpg" muted loop playsinline preload="none" aria-label="@frei_style video"></video><span class="snd" aria-hidden="true">🔇</span></div><figcaption><b>@frei_style</b> · Recipe Reel<br><span><span lang="en">Matcha cookies, step by step.</span><span lang="de">Matcha-Cookies, Schritt für Schritt.</span></span></figcaption></figure></div>
+<p class="rnote"><span lang="en">Tap a video for sound.</span><span lang="de">Für Ton auf ein Video tippen.</span></p>
 </div></section>
 
 <section class="band" id="about"><div class="w ab">
@@ -212,5 +225,6 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;pad
 {const r=document.documentElement;const set=l=>{r.dataset.l=l;r.lang=l;document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));try{localStorage.setItem('vfs-l',l)}catch(e){}};
 let l='en';try{l=localStorage.getItem('vfs-l')||(navigator.language||'').slice(0,2)==='de'&&'de'||'en'}catch(e){}set(l);
 document.querySelectorAll('[data-set]').forEach(b=>b.onclick=()=>set(b.dataset.set));}
+{const vs=[...document.querySelectorAll('.reel video')];if(vs.length){const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.preload='auto';v.play().catch(()=>{})}else v.pause()}),{threshold:.35});vs.forEach(v=>{io.observe(v);v.parentNode.onclick=()=>{const on=v.muted;vs.forEach(o=>{o.muted=true;o.parentNode.classList.remove('on')});v.muted=!on;if(on){v.currentTime=0;v.play();v.parentNode.classList.add('on')}}})}}
 </script>
 </body></html>

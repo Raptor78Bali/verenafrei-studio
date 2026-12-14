@@ -39,7 +39,7 @@ nav .w{display:flex;align-items:center;gap:26px;height:62px}
 .nl{display:flex;gap:24px;font-size:14px}.nl a{text-decoration:none;color:var(--dim)}.nl a:hover{color:var(--ink)}
 .lg{display:flex;border:1px solid var(--line)}.lg button{min-width:42px;min-height:34px;border:0;background:none;color:var(--dim);font:500 11px "IBM Plex Mono";cursor:pointer}
 .lg button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
-@media(max-width:820px){.nl{display:none}}
+@media(max-width:820px){nav .w{flex-wrap:wrap;height:auto;padding-top:12px;padding-bottom:0;row-gap:8px}.nl{order:3;width:100%;overflow-x:auto;scrollbar-width:none;gap:20px;padding:4px 0 12px;white-space:nowrap;font-size:14px}.nl::-webkit-scrollbar{display:none}}
 .hero .w{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,80px);align-items:center;padding-block:clamp(40px,7vw,104px)}
 .hero h1{font-size:clamp(38px,5.4vw,70px);margin:18px 0 22px}
 .lead{font-size:clamp(18px,1.6vw,21px);color:#3B3A35;max-width:34em;margin:0 0 20px}
@@ -147,6 +147,12 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;pad
 @media(max-width:560px){.proof{flex-wrap:nowrap;gap:14px}.proof li{flex:1;font-size:12px}.proof b{font-size:26px}}
 
 .rows li span{flex:1;min-width:0}.rows b{text-align:right}
+
+.abt .ht h1{font-size:clamp(38px,4.4vw,62px);line-height:1.04}.abt .ht h1 em{display:block;font-size:.5em;line-height:1.2;margin-top:.5em;max-width:22em}
+.nums4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2vw,28px);margin-top:clamp(36px,5vw,64px)}.nums4 div{border-top:1px solid rgba(29,29,27,.25);padding-top:14px}.nums4 b{display:block;font:400 clamp(36px,4vw,56px)/1 'IBM Plex Serif',serif}.nums4 span{display:block;margin-top:8px;font-size:14px;opacity:.75}
+.brandlist{font:400 clamp(19px,2.1vw,27px)/1.55 'IBM Plex Serif',serif;margin:12px 0 0;max-width:60em}.brandlist i{opacity:.35;font-style:normal}.brandlist.sm{font-size:clamp(16px,1.6vw,20px)}
+.ab .more{display:inline-block;margin-top:6px;border-bottom:1px solid currentColor;text-decoration:none}
+@media(max-width:820px){.nums4{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -156,6 +162,7 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;pad
 <a href="index.html#work"><span lang="en">Work</span><span lang="de">Arbeiten</span></a>
 <a href="ship-it/index.html"><span lang="en">Ship it</span><span lang="de">Versand</span></a>
 <a href="creator/index.html"><span lang="en">Creator content</span><span lang="de">Creator Content</span></a>
+<a href="about/index.html"><span lang="en">About</span><span lang="de">Über mich</span></a>
 <a href="index.html#contact"><span lang="en">Contact</span><span lang="de">Kontakt</span></a>
 </div>
 <div class="lg" role="group" aria-label="Language"><button data-set="en" aria-pressed="true">EN</button><button data-set="de" aria-pressed="false">DE</button></div>
@@ -242,6 +249,7 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;pad
 <div>
 <p><span lang="en">I studied economics, then spent ten years making food look the way it tastes. I write recipes, cook them, style the table, take the picture and edit it. My work is about natural light, texture and food that looks like someone is about to eat it: warm, real, never stiff. Two cookbooks with Gräfe und Unzer, a third with NXT LVL, and a recipe blog with 74,000 followers since 2016.</span><span lang="de">Ich habe Wirtschaft studiert und dann zehn Jahre lang Essen so aussehen lassen, wie es schmeckt. Ich schreibe Rezepte, koche sie, style den Tisch, mache das Bild und bearbeite es. Meine Bilder leben von natürlichem Licht, Textur und Essen, bei dem man das Gefühl hat, gleich greift jemand zu: warm, echt, nie steif. Zwei Kochbücher bei Gräfe und Unzer, ein drittes bei NXT LVL und seit 2016 ein Rezeptblog mit 74’000 Followern.</span></p>
 <p><span lang="en">My studio is in Canggu, Bali. Brands send their products, we agree the brief on a call, and the images arrive within a week. It works for clients in Singapore as well as it did for clients in Zurich.</span><span lang="de">Mein Studio ist in Canggu, Bali. Marken schicken ihre Produkte, wir klären das Briefing in einem Call, und die Bilder kommen innert einer Woche. Das funktioniert für Kunden in Singapur genauso wie früher für Kunden in Zürich.</span></p>
+<a class="more" href="about/index.html"><span lang="en">More about me →</span><span lang="de">Mehr über mich →</span></a>
 </div></div></section>
 
 <section class="ct" id="contact"><div class="w">

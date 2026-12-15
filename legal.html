@@ -154,6 +154,11 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;pad
 .brandlist{font:400 clamp(19px,2.1vw,27px)/1.55 'IBM Plex Serif',serif;margin:12px 0 0;max-width:60em}.brandlist i{opacity:.35;font-style:normal}.brandlist.sm{font-size:clamp(16px,1.6vw,20px)}
 .ab .more{display:inline-block;margin-top:6px;border-bottom:1px solid currentColor;text-decoration:none}
 @media(max-width:820px){.nums4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.lph{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,60px);align-items:end;margin-bottom:28px}.lph h2{margin:8px 0 0}.lph p:last-child{margin:0;color:var(--mute,#5f5c55)}
+.licg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}.licg figure{margin:0}.licg img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;display:block;border-radius:2px;background:#e9e6df}.licg figcaption{font-size:13.5px;line-height:1.35;margin-top:8px}
+.band.lp{padding-top:clamp(40px,6vw,72px);padding-bottom:clamp(20px,3vw,36px)}
+.fine{font-size:14.5px;line-height:1.55;color:#4f4c46;margin:10px 0 0}
+@media(max-width:820px){.lph{grid-template-columns:1fr;gap:10px}.licg{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -178,7 +183,7 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;pad
 </div></section>
 <footer><div class="w">
 <span>© 2026 Verena Frei Studio</span>
-<span><a href="mailto:verena@frei-style.com">verena@frei-style.com</a> · <a href="https://instagram.com/frei_style">@frei_style</a> · <a href="https://instagram.com/verenafrei_studio">@verenafrei_studio</a> · <a href="legal.html"><span lang="en">Legal</span><span lang="de">Rechtliches</span></a></span>
+<span><a href="mailto:verena@frei-style.com">verena@frei-style.com</a> · <a href="https://instagram.com/frei_style">@frei_style</a> · <a href="https://instagram.com/verenafrei_studio">@verenafrei_studio</a> · <a href="recipe-licensing/index.html"><span lang="en">Recipe licensing</span><span lang="de">Rezept-Lizenzen</span></a> · <a href="legal.html"><span lang="en">Legal</span><span lang="de">Rechtliches</span></a></span>
 </div></footer>
 <script>
 {const r=document.documentElement;const set=l=>{r.dataset.l=l;r.lang=l;document.querySelectorAll('[data-set]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===l));try{localStorage.setItem('vfs-l',l)}catch(e){}};
